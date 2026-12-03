@@ -371,5 +371,8 @@ if __name__ == "__main__":
     rep = build(cfg, out)
     v = validate(out)
     v["broken_links"] = v["broken_links"][:40]; v["private_hits"] = v["private_hits"][:40]
-    print(json.dumps({"out": out.name, "build": rep, "validate": v}, indent=1, ensure_ascii=False))
+    result = json.dumps({"out": out.name, "build": rep, "validate": v}, indent=1, ensure_ascii=False)
+    (out / "validate.json").write_text(result, encoding="utf-8")   # deploy.sh refuses a build without validate.ok
+    (HERE / "build_last.json").write_text(result, encoding="utf-8")
+    print(result)
     sys.exit(0 if v["ok"] else 2)
