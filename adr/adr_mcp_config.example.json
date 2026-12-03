@@ -1,0 +1,12 @@
+{
+  "url": "http://127.0.0.1:36588",
+  "username": "PUT-ADR-USER-HERE",
+  "password": "PUT-ADR-PASSWORD-HERE",
+  "allow_write": false,
+  "allow_delete": false,
+  "allow_server_control": false,
+  "allowed_roots": ["D:\\datht"],
+  "cei_bin": "C:\\Program Files\\ANSYS Inc\\v252\\CEI\\bin",
+  "ansys_version": 252,
+  "default_source": "Claude ADR MCP"
+}

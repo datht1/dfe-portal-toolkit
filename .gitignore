@@ -1,0 +1,28 @@
+# --- never commit secrets or machine state ---
+secrets/
+**/secrets/
+instance/
+**/instance/
+pgsql/
+*.zip
+adr_mcp_config.json
+.dev.vars
+*.key
+*.pem
+!**/client_kit/*.crt
+# --- build output and scratch ---
+build_*/
+!showcase/build_showcase.py
+!showcase/build_showcase_v1.py
+site/
+site_*/
+work/
+.wrangler/
+__pycache__/
+*.pyc
+*.log
+*.bak*
+build_last.json
+build_test.json
+tmp*.sql
+diag*.txt

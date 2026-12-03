@@ -1,0 +1,8 @@
+# ADR MCP server -- installed into C:\venvs\adrmcp by install.ps1
+# MCP SDK: code works with 1.x (FastMCP) and 2.x (MCPServer); pinned to the line the other WS02 servers use.
+mcp>=1.12,<2
+# Official Ansys Dynamic Reporting client (REST objects + Server). 0.10.x supports ADR 2023 R2 and later.
+ansys-dynamicreporting-core>=0.10.2,<0.11
+numpy>=1.23
+Pillow>=9.3
+requests>=2.28

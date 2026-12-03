@@ -1,0 +1,149 @@
+{
+ "site": {
+  "title": "DFE-TECH Simulation Showcase",
+  "tagline": "Selected CFD and CAE projects by DFE-TECH, with interactive 3D results you can explore in your browser.",
+  "base_url": "https://dfe-tech.co.uk",
+  "company_url": "https://dfe-tech.com",
+  "contact_text": "Discuss a similar project",
+  "contact_url": "https://dfe-tech.com/en/contact-us",
+  "project": "dfe-showcase",
+  "d1_name": "dfe-showcase",
+  "hero_points": [
+   "Interactive 3D results in the browser",
+   "Full engineering reports",
+   "CFD and CAE across industries"
+  ],
+  "d1_id": "2bfaa983-1c20-4dd5-8298-32a1c6f1562e",
+  "pbkdf2_iter": 50000
+ },
+ "cases": [
+  {
+   "slug": "drivaer-notchback-external-aero",
+   "code": "DFE003-DRIVAER-NB-G8",
+   "export_dir": "../phaseD/website/DFE003_DrivAer_public_02_01Dec",
+   "hero": "1b6d2562-ed66-11f1-8321-60ff9e7f9b05_image.png",
+   "title": "DrivAer notchback: full-vehicle external aerodynamics",
+   "summary": "Steady RANS virtual wind tunnel of the DrivAer notchback in Ansys Fluent, run through an STL → ANSA → Fluent → EnSight chain, with a porous radiator core. The interactive report holds the 3D surface pressure field, flow views, the cumulative drag and lift build-up and the mesh study.",
+   "chips": [
+    "Automotive",
+    "External aerodynamics",
+    "Ansys Fluent",
+    "ANSA",
+    "EnSight"
+   ],
+   "kpis": [
+    {
+     "value": "0.287",
+     "label": "Drag coefficient Cd",
+     "note": "CdA 0.625 m²"
+    },
+    {
+     "value": "+0.028",
+     "label": "Lift coefficient Cl",
+     "note": "front −0.055 / rear +0.082"
+    },
+    {
+     "value": "425 N",
+     "label": "Drag at 120 km/h",
+     "note": "14.2 kW"
+    }
+   ],
+   "redact": {
+    " (WS02), launched outside the bridge process tree (WMI)": "",
+    "; DFE-TECH independent check and release required before external issue": ""
+   },
+   "access": [
+    "public"
+   ],
+   "filters": [
+    "Automotive",
+    "External aerodynamics",
+    "Ansys Fluent"
+   ]
+  },
+  {
+   "slug": "test-private-case",
+   "code": "DFE003-DRIVAER-NB-G8",
+   "export_dir": "../phaseD/website/DFE003_DrivAer_public_02_01Dec",
+   "hero": "1b6d2562-ed66-11f1-8321-60ff9e7f9b05_image.png",
+   "title": "TEST private case (local test only)",
+   "summary": "Steady RANS virtual wind tunnel of the DrivAer notchback in Ansys Fluent, run through an STL → ANSA → Fluent → EnSight chain, with a porous radiator core. The interactive report holds the 3D surface pressure field, flow views, the cumulative drag and lift build-up and the mesh study.",
+   "chips": [
+    "Automotive",
+    "External aerodynamics",
+    "Ansys Fluent",
+    "ANSA",
+    "EnSight"
+   ],
+   "kpis": [
+    {
+     "value": "0.287",
+     "label": "Drag coefficient Cd",
+     "note": "CdA 0.625 m²"
+    },
+    {
+     "value": "+0.028",
+     "label": "Lift coefficient Cl",
+     "note": "front −0.055 / rear +0.082"
+    },
+    {
+     "value": "425 N",
+     "label": "Drag at 120 km/h",
+     "note": "14.2 kW"
+    }
+   ],
+   "redact": {
+    " (WS02), launched outside the bridge process tree (WMI)": "",
+    "; DFE-TECH independent check and release required before external issue": ""
+   },
+   "access": [
+    "testco"
+   ],
+   "filters": [
+    "Test industry"
+   ]
+  },
+  {
+   "slug": "test-sales-case",
+   "code": "DFE003-DRIVAER-NB-G8",
+   "export_dir": "../phaseD/website/DFE003_DrivAer_public_02_01Dec",
+   "hero": "1b6d2562-ed66-11f1-8321-60ff9e7f9b05_image.png",
+   "title": "TEST sales case (local test only)",
+   "summary": "Steady RANS virtual wind tunnel of the DrivAer notchback in Ansys Fluent, run through an STL → ANSA → Fluent → EnSight chain, with a porous radiator core. The interactive report holds the 3D surface pressure field, flow views, the cumulative drag and lift build-up and the mesh study.",
+   "chips": [
+    "Automotive",
+    "External aerodynamics",
+    "Ansys Fluent",
+    "ANSA",
+    "EnSight"
+   ],
+   "kpis": [
+    {
+     "value": "0.287",
+     "label": "Drag coefficient Cd",
+     "note": "CdA 0.625 m²"
+    },
+    {
+     "value": "+0.028",
+     "label": "Lift coefficient Cl",
+     "note": "front −0.055 / rear +0.082"
+    },
+    {
+     "value": "425 N",
+     "label": "Drag at 120 km/h",
+     "note": "14.2 kW"
+    }
+   ],
+   "redact": {
+    " (WS02), launched outside the bridge process tree (WMI)": "",
+    "; DFE-TECH independent check and release required before external issue": ""
+   },
+   "access": [
+    "sales"
+   ],
+   "filters": [
+    "Sales test"
+   ]
+  }
+ ]
+}
